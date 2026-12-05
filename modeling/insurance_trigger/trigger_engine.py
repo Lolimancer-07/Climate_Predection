@@ -10,7 +10,7 @@ import hashlib
 import json
 from datetime import datetime, timezone
 from dataclasses import dataclass, field
-from typing import Literal, Optional
+from typing import Any, Literal, Optional
 
 
 MODEL_VERSION = "trigger-engine-v0.1"
